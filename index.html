@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Эхо Победы — Виртуальный музей МАОУ СОШ №17, Улан-Удэ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-overlay"></div>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">★</span>
+      <div class="brand-text">
+        <span class="brand-title">Эхо Победы</span>
+        <span class="brand-sub">Виртуальный музей МАОУ СОШ №17, Улан-Удэ</span>
+      </div>
+    </div>
+
+    <nav class="tabs-wrap" aria-label="Разделы музея">
+      <button class="tabs-arrow tabs-arrow--left" type="button" aria-label="Прокрутить вкладки влево">‹</button>
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" role="tab" data-target="history" aria-selected="true">История школы</button>
+        <button class="tab" role="tab" data-target="monuments" aria-selected="false">Памятники Бурятии</button>
+        <button class="tab" role="tab" data-target="archive" aria-selected="false">Архив боевой славы</button>
+        <button class="tab" role="tab" data-target="era" aria-selected="false">Предметы эпохи</button>
+        <button class="tab" role="tab" data-target="school-war" aria-selected="false">Война и моя школа</button>
+        <button class="tab" role="tab" data-target="svo" aria-selected="false">СВО · Доска памяти</button>
+      </div>
+      <button class="tabs-arrow tabs-arrow--right" type="button" aria-label="Прокрутить вкладки вправо">›</button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="page is-active" id="history" role="tabpanel" aria-labelledby="tab-history">
+      <div class="glass">
+        <div class="hero">
+          <span class="hero-badge">1945 — 2025 · 80 лет Великой Победе</span>
+          <h1 class="hero-title">Эхо Победы</h1>
+          <p class="hero-lead">
+            Виртуальный музей МАОУ СОШ №17 г. Улан-Удэ. Истории, лица и предметы,
+            которые соединяют нашу школу с памятью о войне и о тех, кто защищает Родину сегодня.
+          </p>
+        </div>
+
+        <h2 class="section-title">История школы</h2>
+        <p class="lead">Юбилейные страницы, летопись поколений и «Книга на 50 лет».</p>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <div class="card-media">
+              <span class="media-placeholder">Фото · юбилей школы</span>
+            </div>
+            <div class="card-body">
+              <h3>Юбилей школы</h3>
+              <p>Хроника круглых дат, фотографии торжеств, воспоминания выпускников разных лет.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <span class="media-placeholder">PDF / галерея · «Книга на 50 лет»</span>
+            </div>
+            <div class="card-body">
+              <h3>Книга на 50 лет</h3>
+              <p>Юбилейное издание, собравшее летопись школы: учителя, классы, события, награды.</p>
+              <!-- TODO: подставить ссылку на PDF -->
+              <a class="btn" href="#" aria-disabled="true">Открыть книгу</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="monuments" role="tabpanel" aria-labelledby="tab-monuments" hidden>
+      <div class="glass">
+        <h2 class="section-title">Памятники Республики Бурятия</h2>
+        <p class="lead">Видеоэкскурсии по мемориалам, рассказывающим о подвиге нашего народа.</p>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · Мемориал Победы</span>
+            </div>
+            <div class="card-body">
+              <h3>Мемориал Победы, Улан-Удэ</h3>
+              <p>Главный памятник столицы Бурятии, посвящённый воинам-землякам.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · Памятник труженикам тыла</span>
+            </div>
+            <div class="card-body">
+              <h3>Памятник труженикам тыла</h3>
+              <p>Тем, кто ковал Победу в цехах и на полях республики.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · Вечный огонь</span>
+            </div>
+            <div class="card-body">
+              <h3>Вечный огонь</h3>
+              <p>Огонь Памяти — символ непрерывной благодарности поколений.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · Памятники районов</span>
+            </div>
+            <div class="card-body">
+              <h3>Памятники в районах Бурятии</h3>
+              <p>Сёла и города республики хранят свои мемориалы и обелиски.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="archive" role="tabpanel" aria-labelledby="tab-archive" hidden>
+      <div class="glass">
+        <h2 class="section-title">Архив уголка боевой славы</h2>
+        <p class="lead">Документы и фотографии с архивной флешки школьного музея — оцифрованы и открыты для каждого.</p>
+
+        <div class="grid grid--3">
+          <figure class="tile"><span class="media-placeholder">Скан · Письмо с фронта</span><figcaption>Письма с фронта</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Скан · Наградной лист</span><figcaption>Наградные листы</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Скан · Фронтовая газета</span><figcaption>Фронтовые газеты</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Скан · Похоронка</span><figcaption>Извещения</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Фото · Ветераны школы</span><figcaption>Ветераны школы</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Фото · Уголок славы</span><figcaption>Уголок боевой славы</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="era" role="tabpanel" aria-labelledby="tab-era" hidden>
+      <div class="glass">
+        <h2 class="section-title">Предметы эпохи</h2>
+        <p class="lead">Игрушки, бытовые вещи и военные артефакты — материальная память времени.</p>
+
+        <div class="grid grid--3">
+          <figure class="tile"><span class="media-placeholder">Фото · Игрушки</span><figcaption>Детские игрушки</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Фото · Каска</span><figcaption>Солдатская каска</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Фото · Фляга</span><figcaption>Фляга и котелок</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Фото · Радиоприёмник</span><figcaption>Радиоприёмник</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Фото · Утюг</span><figcaption>Утюг на углях</figcaption></figure>
+          <figure class="tile"><span class="media-placeholder">Фото · Школьная форма</span><figcaption>Школьная форма</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="school-war" role="tabpanel" aria-labelledby="tab-school-war" hidden>
+      <div class="glass">
+        <h2 class="section-title">Война в истории моей школы</h2>
+        <p class="lead">Внуки и правнуки рассказывают о своих дедах — видео-комментарии к семейным фотографиям.</p>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · «Мой прадед»</span>
+            </div>
+            <div class="card-body">
+              <h3>«Мой прадед»</h3>
+              <p>Ученик рассказывает историю своего прадеда — фронтовика и героя семьи.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · «Письма из 1944-го»</span>
+            </div>
+            <div class="card-body">
+              <h3>«Письма из 1944-го»</h3>
+              <p>Семейные письма с фронта — чтение и комментарии правнуков.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · «Бабушка-труженица»</span>
+            </div>
+            <div class="card-body">
+              <h3>«Бабушка-труженица»</h3>
+              <p>Истории о тыле — детство наших бабушек в военные и послевоенные годы.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media card-media--video">
+              <span class="media-placeholder">Видео · «Семейный альбом»</span>
+            </div>
+            <div class="card-body">
+              <h3>«Семейный альбом»</h3>
+              <p>Фотографии дедов с пояснениями внуков — голоса поколений соединяются.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="svo" role="tabpanel" aria-labelledby="tab-svo" hidden>
+      <div class="glass">
+        <h2 class="section-title">СВО · Доска памяти</h2>
+        <p class="lead">Ученики нашей школы, отдавшие жизнь за Родину. Помним каждого.</p>
+
+        <div class="grid grid--3 memorial">
+          <article class="memorial-card">
+            <div class="memorial-photo"><span class="media-placeholder">Портрет</span></div>
+            <h3 class="memorial-name">Имя Фамилия</h3>
+            <p class="memorial-dates">19__ — 20__</p>
+            <p class="memorial-note">Выпускник школы. Краткая биография.</p>
+          </article>
+          <article class="memorial-card">
+            <div class="memorial-photo"><span class="media-placeholder">Портрет</span></div>
+            <h3 class="memorial-name">Имя Фамилия</h3>
+            <p class="memorial-dates">19__ — 20__</p>
+            <p class="memorial-note">Выпускник школы. Краткая биография.</p>
+          </article>
+          <article class="memorial-card">
+            <div class="memorial-photo"><span class="media-placeholder">Портрет</span></div>
+            <h3 class="memorial-name">Имя Фамилия</h3>
+            <p class="memorial-dates">19__ — 20__</p>
+            <p class="memorial-note">Выпускник школы. Краткая биография.</p>
+          </article>
+        </div>
+
+        <p class="memorial-foot">Вечная память героям.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-years">1945 — 2025</span>
+      <span class="footer-text">МАОУ СОШ №17, г. Улан-Удэ · Виртуальный музей «Эхо Победы»</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
